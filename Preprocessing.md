@@ -11,6 +11,7 @@ FastQC was used on Illumina paired-end FASTQ files. 20979851 reads were identifi
 
 The %GC content was 41%, which seems to be consistent with the theoretical distribution.
 ![image](https://github.com/user-attachments/assets/3c93ff21-be73-41ad-a626-fd98206d2c39)
+
 _Figure 1:Chromosome 3 GC content_
 
 Per-base sequence quality remained consistent throughout positions in the read.
