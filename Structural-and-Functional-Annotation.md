@@ -1,4 +1,4 @@
-# Structural Annotation
+# Repeat Identification
 
 ## Purpose
 Soft-masking is an important step in identifying repetitive sequences that would otherwise be ignored by annotation software.
