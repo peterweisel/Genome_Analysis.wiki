@@ -20,6 +20,8 @@ _Figure 2: Initial assembly statistics from Bandage_
 ## Discussion
 Although Nanopore reads are long, they also have high error rates. High base accuracy is needed to perform downstream functional and structural annotations; thus, errors in the assembly need to be improved using Illumina short reads
 
+***
+
 # Assembly Polishing
 
 ## Purpose
@@ -33,6 +35,8 @@ A polished assembly was returned by Pilon in FASTA format. Evaluation of the ass
 
 ## Discussion
 The polished assembly will now be used as the de novo genome for downstream analyses such as structural and functional annotations. 
+
+***
 
 # Assembly Evaluation
 
