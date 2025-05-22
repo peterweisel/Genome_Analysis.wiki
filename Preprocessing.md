@@ -32,6 +32,8 @@ _Figure 4: Chromosome 3 per-base sequence content_
 ## Discussion
 Since no serious problems or biases were detected from FastQC, raw Illumina reads were then trimmed in the following preprocessing step.
 
+***
+
 # Read Trimming
 
 ## Purpose
