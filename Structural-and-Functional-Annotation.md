@@ -21,9 +21,10 @@ The soft-masked genome will serve as input to downstream structural annotation s
 # Structural Annotation
 
 ## Purpose
-
+In order to identify structural elements within our assembly, BRAKER2 was used to annotate the N. Japonicum genome using both RNA-seq alignments and protein sequences. 
 
 ## Methods
+The `bioinfo-tools`, `samtools`, `braker`, and `GeneMark`
 
 ## Results
 
