@@ -24,7 +24,7 @@ The soft-masked genome will serve as input to downstream structural annotation s
 In order to identify structural elements within our assembly, BRAKER2 was used to annotate the N. Japonicum genome using both RNA-seq alignments and protein sequences. Structural annotation was performed to identify structures within the genome (e.g., exons, introns, coding sequences) as well as their locations within the genome
 
 ## Methods
-The `bioinfo-tools`, `samtools`, `braker`, and `GeneMark` libraries were loaded to access the `braker.pl` script. Sorted BAM files containing RNA-seq aligned reads were provided for all samples. A FASTA file containing protein sequences, `embryophyte_proteomes.faa`, was provided along with the soft-masked assembly from RepeatMasker. The soft-masked genome was specified using the `--softmasking` argument. Paths to the AUGUSTUS and GeneMark modules were provided as well for gene prediction.
+The `bioinfo-tools`, `samtools`, `braker`, and `GeneMark` libraries were loaded to access the `braker.pl` script. Sorted BAM files containing RNA-seq aligned reads were provided for all samples. A FASTA file containing protein sequences, `embryophyte_proteomes.faa`, was provided along with the soft-masked assembly from RepeatMasker. The soft-masked genome was specified using the `--softmasking` argument. Paths to the AUGUSTUS and GeneMark modules were provided as well for gene prediction. NOTE: RNA-seq alignment described in section 4.
 
 ## Results
 Several files were outputted, including a gene annotation file `braker.gff3` (Figure 2). For example, contig 130 from the soft-masked assembly was categorized as transcript structures (i.e., exon, CDS) at different genome coordinates. A protein file in FASTA format was also returned (Figure 3). This was not used in downstream analyses, as we received a clearer FASTA file from AGAT in the next step.
@@ -45,10 +45,10 @@ The GFF3 file provided by BRAKER was cleaned and standardized in the following s
 # AGAT Correction
 
 ## Purpose
-AGAT was used to clean and standardise 
+AGAT was used to clean and standardise the previously mentioned GFF3 file in preparation for downstream analyses.
 
 ## Methods
-The `bioinfo-tools` and `AGAT/1.3.2` libraries were loaded to gain access to the following scripts: `agat_convert_sp_gxf2gxf.pl`, `agat_sp_manage_IDs.pl`, `agat_sp_statistics.pl`, `agat_sp_extract_sequences.pl`. `braker.gff3` served as the input and was sorted into a new GFF file. Gene and transcript IDs were standardized and cleaned using the 'NJAP' prefix, similar to Zhou et al.
+The `bioinfo-tools` and `AGAT/1.3.2` libraries were loaded to gain access to the following scripts: `agat_convert_sp_gxf2gxf.pl`, `agat_sp_manage_IDs.pl`, `agat_sp_statistics.pl`, `agat_sp_extract_sequences.pl`. `braker.gff3` served as the input and was sorted into a new GFF file. Gene and transcript IDs were standardized and cleaned using the 'NJAP' prefix, similar to Zhou et al (2023).
 
 ## Results
 
@@ -83,7 +83,7 @@ The eggNOG-mapper script returned a `n_japonicum_eggnog.emapper.annotations` fil
 
 ## Discussion
 
-Functional annotation is a necessary step to assign biological roles to the predicted protein sequences. These descriptions and gene ontology codes are essential for interpreting differentially expressed genes and common mechanisms associated with these genes. Functional annotations for the top upregulated and downregulated genes are described in the differential gene expression and gene enrichment section. 
+Functional annotation is a necessary step to assign biological roles to the predicted protein sequences. These descriptions and gene ontology codes are essential for interpreting differentially expressed genes and common mechanisms associated with these genes. Functional annotations for the top upregulated and downregulated genes are described in the differential gene expression and gene enrichment section (section 4). 
 
 ***
 
@@ -96,3 +96,5 @@ Brůna, T., Hoff, K. J., Lomsadze, A., Stanke, M., & Borodovsky, M. (2021). BRAK
 Dainat, J., Hereñú, D., Murray, K. D., Davis, E., Ugrin, I., Crouch, K., LucileSol, Agostinho, N., Pascal-Git, Zollman, Z., & Tayyrov. (2025). NBISWeden/AGAT: AGAT-V1.4.1. Zenodo. https://doi.org/10.5281/zenodo.13799920
 
 Cantalapiedra, C. P., Hernández-Plaza, A., Letunic, I., Bork, P., & Huerta-Cepas, J. (2021). eggNOG-mapper v2: Functional Annotation, Orthology Assignments, and Domain Prediction at the Metagenomic Scale. Molecular Biology and Evolution, 38(12), 5825–5829. https://doi.org/10.1093/molbev/msab293
+
+Zhou, X., Peng, T., Zeng, Y., Cai, Y., Zuo, Q., Zhang, L., Dong, S., & Liu, Y. (2023). Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses. Frontiers in Plant Science, 14. https://doi.org/10.3389/fpls.2023.1271357
