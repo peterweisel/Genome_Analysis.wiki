@@ -80,3 +80,5 @@ NOTE: When I have extra time while analyses are running, I will work on answerin
 
 ## Documentation
 * I will record notes on my progress throughout the project. Log files for each analysis will be recorded as well.
+
+Zhou, X., Peng, T., Zeng, Y., Cai, Y., Zuo, Q., Zhang, L., Dong, S., & Liu, Y. (2023). Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses. Frontiers in Plant Science, 14. https://doi.org/10.3389/fpls.2023.1271357
