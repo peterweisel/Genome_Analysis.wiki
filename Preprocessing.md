@@ -47,3 +47,11 @@ Trimmomatic removed zero reads from the original data, consistent with the FastQ
 
 ## Discussion
 Since zero reads were dropped, and the sample was not contaminated with adapter sequences, our original data was used in the downstream analyses.
+
+***
+
+# Citations
+
+Babraham Bioinformatics - FastQC A Quality Control tool for High Throughput Sequence Data. (n.d.). https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+
+Bolger, A. M., Lohse, M., & Usadel, B. (2014). Trimmomatic: a flexible trimmer for Illumina sequence data. Bioinformatics, 30(15), 2114–2120. https://doi.org/10.1093/bioinformatics/btu170
