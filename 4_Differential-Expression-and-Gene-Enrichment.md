@@ -8,7 +8,7 @@ The `bioinfo-tools`, `HISAT2`, `samtools`, and `htseq` libraries were loaded. In
 
 <img width="913" alt="image" src="https://github.com/user-attachments/assets/9d0558ca-a85d-4bd8-a0df-1e1ccb56b6dc" />
 
-_Figure 1: Genome index files produced by HISAT2_
+_Figure 1: Genome index files produced by HISAT2._
 
 # Results
 
@@ -42,27 +42,27 @@ _Figure 3: Summary of differential gene expression produced by DESeq2._
 
 DESeq2 measured the fold change, the ratio of expression levels between control and heat-treated samples, and adjusted p-value for each gene. 
 
-The volcano plot in Figure 5 shows the spread of individual genes based on gene expression and adjusted p-values. The initial results provided by Figure 3 can be visualized in this plot. There is a wide variety of genes that are both upregulated and downregulated; however, not all genes are significantly expressed. A threshold of +/- 2 log(FC) was used to categorize upregulation and downregulation, respectively
+The volcano plot in Figure 4 shows the spread of individual genes based on gene expression and adjusted p-values. The initial results provided by Figure 3 can be visualized in this plot. There is a wide variety of genes that are both upregulated and downregulated; however, not all genes are significantly expressed. A threshold of +/- 2 log(FC) was used to categorize upregulation and downregulation, respectively.
 
 ![Rplot](https://github.com/user-attachments/assets/0cc52890-64b7-46e1-94b6-58dc3f2c123a)
 
 _Figure 4: Volcano plot showing distribution of differentially regulated genes. Blue points show significantly expressed genes (p-value < 0.05). Red points show significantly upregulated (log2FC > 0, p-value < 0.05) and downregulated genes (log2FC < 0, p-value < 0.05)._
 
-The top 10 downregulated and upregulated genes are shown in Figures 4 and 5, respectively. The functional annotation descriptions were provided by eggNOG-mapper. The statistical significance and changes in expression are shown in Figure 6. Some common genes that were upregulated during heat exposure include histones, lipid enzymes, glycoside hydrolases, heat shock proteins, endonucleases, and exostosin proteins (Figure 4). On the other hand, some common genes that were downregulated during heat stress included transcription factors, ion channels, chaperone proteins involved in protein degradation, and proteins associated with the phenylpropanoid pathway (Figure 5).
+The top 10 downregulated and upregulated genes are shown in Figures 5 and 6, respectively. The functional annotation descriptions were provided by eggNOG-mapper. Some common genes that were upregulated during heat exposure include histones, lipid enzymes, glycoside hydrolases, heat shock proteins, endonucleases, and exostosin proteins (Figure 5). On the other hand, some common genes that were downregulated during heat stress included transcription factors, ion channels, chaperone proteins involved in protein degradation, and proteins associated with the phenylpropanoid pathway (Figure 6).
 
 <img width="1491" alt="image" src="https://github.com/user-attachments/assets/aaee5053-6d90-4eaf-a30a-be0ff3119cd1" />
 
-_Figure 4: Top 10 upregulated genes sorted by fold change. Functional annotation descriptions were provided by eggNOG-mapper._
+_Figure 5: Top 10 upregulated genes sorted by fold change. Functional annotation descriptions were provided by eggNOG-mapper._
 
 <img width="493" alt="image" src="https://github.com/user-attachments/assets/4d7ee3d8-8be9-47f3-9973-671e9a21da12" />
 
-_Figure 5: Top 10 downregulated genes sorted by fold change. Functional annotation descriptions were provided by eggNOG-mapper._
+_Figure 6: Top 10 downregulated genes sorted by fold change. Functional annotation descriptions were provided by eggNOG-mapper._
 
-A principal component analysis was conducted (Figure 6) to analyze the clustering of samples across two principal components (PC). PC1 explains 66% of the variance between the control and heat-treated groups, with a clear separation between sample clusters. PC2 captured 19% of the variance, possibly due to biological variation between replicates.
+A principal component analysis was conducted (Figure 7) to analyze the clustering of samples across two principal components (PC). PC1 explains 66% of the variance between the control and heat-treated groups, with a clear separation between sample clusters. PC2 captured 19% of the variance, possibly due to biological variation between replicates.
 
 <img width="725" alt="image" src="https://github.com/user-attachments/assets/55492815-76fd-449a-9066-c5fab325ae04" />
 
-_Figure 6: Principal Component Analysis summarizing similarities between control and heat-treated RNA-seq samples._
+_Figure 7: Principal Component Analysis summarizing similarities between control and heat-treated RNA-seq samples._
 
 ***
 
@@ -77,13 +77,13 @@ The `topGO` library was loaded into R. GO codes were extracted from the eggNOG-m
 
 # Results
 
-By comparing significantly upregulated and downregulated genes with gene ontology enrichment analysis, we can identify which processes are enriched when N. japonicum is exposed to 12 hours of heat. When exposed to heat stress, upregulated GO pathways seem to be associated with plant survival and damage repair (Figure 7, top). DNA metabolic processes are the most significantly upregulated GO term, possibly reflecting DNA repair and chromatin remodelling processes. This may explain why NJAPT00000002750 is significantly upregulated and is categorized as a histone H2A protein. Group II intron splicing was another enriched term associated with upregulated gene expression. Intron splicing describes the process of removing introns from pre-mRNA transcripts and joining exons. This enrichment may suggest an upregulation in RNA transcript processing when N. japonicum is exposed to stress. Cellular lipid catabolic processes were also enriched in upregulated genes, indicating increased breakdown of lipids to provide energy in times of heat stress. Upregulation of NJAPT00000011908, belonging to the 'GDSL' lipolytic enzyme family, and NJAPT00000010760, pyruvate dehydrogenase genes, explains why this process is activated during heat response. Protein localization was another activated pathway during upregulated gene expression. This may be associated with the localization of NJAPT00000011320, a heat shock protein.
+By comparing significantly upregulated and downregulated genes with gene ontology enrichment analysis, we can identify which processes are enriched when N. japonicum is exposed to 12 hours of heat. When exposed to heat stress, upregulated GO pathways seem to be associated with plant survival and damage repair (Figure 8, top). DNA metabolic processes are the most significantly upregulated GO term, possibly reflecting DNA repair and chromatin remodelling processes. This may explain why NJAPT00000002750 is significantly upregulated and is categorized as a histone H2A protein. Group II intron splicing was another enriched term associated with upregulated gene expression. Intron splicing describes the process of removing introns from pre-mRNA transcripts and joining exons. This enrichment may suggest an upregulation in RNA transcript processing when N. japonicum is exposed to stress. Cellular lipid catabolic processes were also enriched in upregulated genes, indicating increased breakdown of lipids to provide energy in times of heat stress. Upregulation of NJAPT00000011908, belonging to the 'GDSL' lipolytic enzyme family, and NJAPT00000010760, pyruvate dehydrogenase genes, explains why this process is activated during heat response. Protein localization was another activated pathway during upregulated gene expression. This may be associated with the localization of NJAPT00000011320, a heat shock protein.
 
-Downregulated gene expression produced gene ontology terms associated with photosynthesis, cellular responses to light, and hormones (Figure 7, bottom). Photosynthesis and light harvesting may indicate downregulation of photosynthesis under heat stress. Cellular responses to acidic chemicals, chemical stimuli, and hormone stimuli may indicate the suppression of plant growth during heat response. Response to low-light intensity stimuli could be downregulated due to plants emphasizing non-light response mechanisms to conserve energy. Downregulation of mechanisms not associated with heat response may occur to conserve energy and resources. Roura et al. (2008) showed that heat shocks to lettuce reduced phenylalanine ammonia lyase activity, similar to the downregulation of NJAPT00000008546 in N. japonicum.
+Downregulated gene expression produced gene ontology terms associated with photosynthesis, cellular responses to light, and hormones (Figure 8, bottom). Photosynthesis and light harvesting may indicate downregulation of photosynthesis under heat stress. Cellular responses to acidic chemicals, chemical stimuli, and hormone stimuli may indicate the suppression of plant growth during heat response. Response to low-light intensity stimuli could be downregulated due to plants emphasizing non-light response mechanisms to conserve energy. Downregulation of mechanisms not associated with heat response may occur to conserve energy and resources. Roura et al. (2008) showed that heat shocks to lettuce reduced phenylalanine ammonia lyase activity, similar to the downregulation of NJAPT00000008546 in N. japonicum.
 
 ![Rplot01](https://github.com/user-attachments/assets/55600cb0-aff6-42b8-b5b5-ad9727a13c59)
 
-_Figure 7: Gene enrichment pathways associated with upregulated genes (top) and downregulated genes (bottom)_
+_Figure 8: Gene enrichment pathways associated with upregulated genes (top) and downregulated genes (bottom)._
 
 # Discussion
 
@@ -104,3 +104,5 @@ Putri, G. H., Anders, S., Pyl, P. T., Pimanda, J. E., & Zanini, F. (2022). Analy
 Stanke, M., Diekhans, M., Baertsch, R., & Haussler, D. (2008). Using native and syntenically mapped cDNA alignments to improve de novo gene finding. Bioinformatics, 24(5), 637–644. https://doi.org/10.1093/bioinformatics/btn013
 
 Stanke, M., Schöffmann, O., Morgenstern, B., & Waack, S. (2006). Gene prediction in eukaryotes with a generalized hidden Markov model that uses hints from external sources. BMC Bioinformatics, 7(1). https://doi.org/10.1186/1471-2105-7-62
+
+Zhou, X., Peng, T., Zeng, Y., Cai, Y., Zuo, Q., Zhang, L., Dong, S., & Liu, Y. (2023). Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses. Frontiers in Plant Science, 14. https://doi.org/10.3389/fpls.2023.1271357
