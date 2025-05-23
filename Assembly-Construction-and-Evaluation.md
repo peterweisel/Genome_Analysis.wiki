@@ -67,3 +67,17 @@ _Table 3: Quast assembly report._
 ## Discussion
 
 Although BUSCO reported a very low completeness score, this is entirely due to the partial genome used in assembly construction. Only 1 of 14 chromosomes was used to assemble the genome, which explains why ~11% of genes were identified using the viridiplantae_odb10 lineage dataset. The remaining 376 BUSCO groups may be present on the chromosomes not included in the assembly. We achieved both a high N50 and low L50. We will use this polished assembly for downstream analyses.
+
+***
+
+# Citations
+
+Kolmogorov, M., Yuan, J., Lin, Y., & Pevzner, P. A. (2019). Assembly of long, error-prone reads using repeat graphs. Nature Biotechnology, 37(5), 540–546. https://doi.org/10.1038/s41587-019-0072-8
+
+Wick, R. R., Schultz, M. B., Zobel, J., & Holt, K. E. (2015). Bandage: interactive visualization of de novo genome assemblies. Bioinformatics, 31(20), 3350–3352. https://doi.org/10.1093/bioinformatics/btv383
+
+Walker, B. J., Abeel, T., Shea, T., Priest, M., Abouelliel, A., Sakthikumar, S., Cuomo, C. A., Zeng, Q., Wortman, J., Young, S. K., & Earl, A. M. (2014). PilOn: an integrated tool for comprehensive microbial variant detection and genome assembly improvement. PLoS ONE, 9(11), e112963. https://doi.org/10.1371/journal.pone.0112963
+
+Gurevich, A., Saveliev, V., Vyahhi, N., & Tesler, G. (2013). QUAST: quality assessment tool for genome assemblies. Bioinformatics, 29(8), 1072–1075. https://doi.org/10.1093/bioinformatics/btt086
+
+Manni, M., Berkeley, M. R., Seppey, M., Simão, F. A., & Zdobnov, E. M. (2021). BUSCO Update: Novel and Streamlined Workflows along with Broader and Deeper Phylogenetic Coverage for Scoring of Eukaryotic, Prokaryotic, and Viral Genomes. Molecular Biology and Evolution, 38(10), 4647–4654. https://doi.org/10.1093/molbev/msab199
