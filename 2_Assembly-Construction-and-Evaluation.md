@@ -4,7 +4,7 @@
 As there is no existing reference genome available for N. japonicum, de novo assembly is necessary to construct a genome for this species. It is essential to build a genome for N. japonicum to analyze its response to heat and drought through both functional annotation and gene expression analyses.
 
 ## Methods
-Flye was used to assemble a de novo genome of N. japonicum using Chromosome 3 Nanopore long reads in FASTQ format. An estimated genome size of 184M was provided. Flye reported a FASTA file with the assembly.
+The `bioinfo-tools` and `flye` libraries were loaded. Flye was used to assemble a de novo genome of N. japonicum using Chromosome 3 Nanopore long reads in FASTQ format. An estimated genome size of 184M was provided. Flye reported a FASTA file with the assembly.
 
 ## Results
 ![genome_assembly_gfa](https://github.com/user-attachments/assets/866cd6dd-94a3-4822-be43-31c7fae06116)
@@ -28,7 +28,7 @@ Although Nanopore reads are long, they also have high error rates. High base acc
 Polishing the Nanopore assembly with Illumina short reads can correct any errors in the coding regions. This is a necessary step in ensuring we have a correct assembly for downstream analyses.
 
 ## Methods
-BWA was used to index the de novo genome from Flye. BWA mem was used to perform local alignment of Chromosome 3 Illumina short reads, which produced a BAM file, which was then sorted and indexed. Pilon was then provided with the Flye assembly in FASTA format as well as the sorted BAM file previously mentioned. A polished assembly was outputted in FASTA format.
+The `bioinfo-tools`, `Pilon`, `samtools`, and `bwa` libraries were loaded. BWA was used to index the de novo genome from Flye. BWA mem was used to perform local alignment of Chromosome 3 Illumina short reads, which produced a BAM file, which was then sorted and indexed. Pilon was then provided with the Flye assembly in FASTA format as well as the sorted BAM file previously mentioned. A polished assembly was outputted in FASTA format.
 
 ## Results
 A polished assembly was returned by Pilon in FASTA format. Evaluation of the assembly is discussed in the next section.
