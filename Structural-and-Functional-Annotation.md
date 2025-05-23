@@ -31,14 +31,13 @@ Several files were outputted, including a gene annotation file `braker.gff3` (Fi
 
 <img width="1616" alt="image" src="https://github.com/user-attachments/assets/b90c4656-4de8-488f-8bca-07d55c80f722" />
 
-_Figure 2: General feature format file (GFF3) provided by BRAKER._
+_Figure 2: General feature format file (GFF3) provided by BRAKER2._
 
 <img width="1050" alt="image" src="https://github.com/user-attachments/assets/634f81f6-44d7-4a5f-ab83-625c95d3cea5" />
 
-_Figure 3: Protein annotation file provided by BRAKER._
+_Figure 3: Protein annotation file provided by BRAKER2._
 
 ## Discussion
-
 The GFF3 file provided by BRAKER was cleaned and standardized in the following step.
 
 ***
@@ -69,7 +68,6 @@ The aforementioned files served as input for functional annotation in the next a
 
 ***
 
-
 # Functional Annotation
 
 ## Purpose
@@ -86,3 +84,15 @@ The eggNOG-mapper script returned a `n_japonicum_eggnog.emapper.annotations` fil
 ## Discussion
 
 Functional annotation is a necessary step to assign biological roles to the predicted protein sequences. These descriptions and gene ontology codes are essential for interpreting differentially expressed genes and common mechanisms associated with these genes. Functional annotations for the top upregulated and downregulated genes are described in the differential gene expression and gene enrichment section. 
+
+***
+
+# Citations
+
+Tarailo‐Graovac, M., & Chen, N. (2009). Using RepeatMasker to identify repetitive elements in genomic sequences. Current Protocols in Bioinformatics, 25(1). https://doi.org/10.1002/0471250953.bi0410s25
+
+Brůna, T., Hoff, K. J., Lomsadze, A., Stanke, M., & Borodovsky, M. (2021). BRAKER2: automatic eukaryotic genome annotation with GeneMark-EP+ and AUGUSTUS supported by a protein database. NAR Genomics and Bioinformatics, 3(1). https://doi.org/10.1093/nargab/lqaa108
+
+Dainat, J., Hereñú, D., Murray, K. D., Davis, E., Ugrin, I., Crouch, K., LucileSol, Agostinho, N., Pascal-Git, Zollman, Z., & Tayyrov. (2025). NBISWeden/AGAT: AGAT-V1.4.1. Zenodo. https://doi.org/10.5281/zenodo.13799920
+
+Cantalapiedra, C. P., Hernández-Plaza, A., Letunic, I., Bork, P., & Huerta-Cepas, J. (2021). eggNOG-mapper v2: Functional Annotation, Orthology Assignments, and Domain Prediction at the Metagenomic Scale. Molecular Biology and Evolution, 38(12), 5825–5829. https://doi.org/10.1093/molbev/msab293
