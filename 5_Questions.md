@@ -38,7 +38,7 @@
 11. Would you expect to see other letters than A, T, G, C in the DNA sequence of an assembly? If so, what would they mean?  
 * N is a letter that can possibly be seen in an assembly. N represents unknown bases that cannot be determined. These can be seen in between contigs within scaffolds if the sequence cannot be determined.
 
-Assembly evaluation  
+## Assembly evaluation  
 
 12. What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three. 
 * We can evaluate genome assemblies based on contiguity, completeness, and correctness.
